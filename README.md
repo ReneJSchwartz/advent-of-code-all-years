@@ -8,6 +8,7 @@ Summary for the years
 - 2022: Python (15*), C# in game engine (1*)
 - 2023: C# (9*)
 - 2024: JavaScript (6*) + Python (5*)
-- 2025: GDScript in game engine (2*)
+- 2025: GDScript in Godot game engine (2*)
+- 2026: Python (1*), Lua (0*)
 
-Total stars: 72*
+Total stars: 73*
