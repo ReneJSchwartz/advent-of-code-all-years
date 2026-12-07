@@ -5,10 +5,10 @@ Summary for the years
 - 2015: Perl (10*)
 - 2016: Kotlin (4*)
 - 2021: C# (19*), JavaScript (1*)
-- 2022: Python (15*), C# in game engine (1*)
+- 2022: Python (15*), C# in Unity game engine (1*)
 - 2023: C# (9*)
 - 2024: JavaScript (6*) + Python (5*)
 - 2025: GDScript in Godot game engine (2*)
-- 2026: Python (1*), Lua (0*)
+- 2026: Lua (1*) in LÖVE 2D game engine, Python (1*)
 
-Total stars: 73*
+Total stars: 74*
