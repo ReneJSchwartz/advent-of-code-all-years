@@ -9,6 +9,6 @@ Summary for the years
 - 2023: C# (9*)
 - 2024: JavaScript (6*) + Python (5*)
 - 2025: GDScript in Godot game engine (2*)
-- 2026: Lua (1*) in LÖVE 2D game engine, Python (1*)
+- 2026: Lua (2*) in LÖVE 2D game engine, Python (1*)
 
-Total stars: 74*
+Total stars: 75*
