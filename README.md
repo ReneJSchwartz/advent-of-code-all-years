@@ -12,4 +12,4 @@ Summary for the years
 - 2025: GDScript in Godot game engine (2*)
 - 2026: Lua (3*) in LÖVE 2D game engine, Python (4*)
 
-Total stars: 80*
+Total stars: 81*
