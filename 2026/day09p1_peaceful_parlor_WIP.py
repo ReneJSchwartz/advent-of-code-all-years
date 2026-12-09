@@ -5,14 +5,16 @@ w = len(input[0])
 # components
 c = {} 
 
-for y in range (h):
-    for x in range (w):
-        c[f'{y},{x}'] = input[y][x]
+def place_inputs():
+    for y in range (h):
+        for x in range (w):
+            c[f'{y},{x}'] = input[y][x]
 
+# replace at position
 def replace(y, index, char):
-    """replace at position"""
     input[y] = input[y][:index] + char + input[y][index + 1:]
 
+#f_top_req = "#"
 def place_corners():
     for y in range (h):
         for x in range (w):
@@ -35,9 +37,7 @@ def place_corners():
                 elif left in "#7J" and \
                      bottom in "#F7":
                     replace(y, x, "L")
-
-place_corners()
-
+    place_inputs()
 
 def place_pipes():
     """straight pipes, that is"""
@@ -48,10 +48,16 @@ def place_pipes():
                 left = c.get(f'{y},{x - 1}', '#')
                 bottom = c.get(f'{y + 1},{x}', '#')
                 right = c.get(f'{y},{x + 1}', '#')
-                if left in "-L" and right in "-J":
+                if left in "-LF" and right in "-J7":
                     replace(y, x, "-")
-                if top in "|" and bottom in "|":
+                if top in "|F7" and bottom in "|LJ":
                     replace(y, x, "|")
+    place_inputs()
+
+place_inputs()
+place_corners()
+place_pipes()
+place_corners()
 place_pipes()
 
 def print_board():
