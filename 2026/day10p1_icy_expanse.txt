@@ -1,0 +1,47 @@
+Just counted the path lengths the robots take manually with eyes or by writing to path in a text file. Can't share those due to input sharing rules.
+I've done pathfinding algos before in school and in free time so replicating one wasn't in the books. Was fun finally trying to solve a task without programming. 
+
+Maze 1
+@1 28
+@2 20
+@3 12
+@4 16
+		= 76
+
+M2
+@1 8
+8
+8
+8
+8
+8
+8
+8
+8
+8
+8
+@12 8
+		= 96
+
+M3
+12
+12
+12
+16
+16
+		= 68
+
+M4
+40
+32
+32 
+		= 104
+  
+M5
+436
+164
+		= 600
+
+multiplied together
+total 30958387200
+  
