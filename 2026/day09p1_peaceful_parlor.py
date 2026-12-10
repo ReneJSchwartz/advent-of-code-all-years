@@ -10,7 +10,7 @@ def place_inputs():
             c[f'{y},{x}'] = input[y][x]
 
 def replace(y, index, char):
-    input[y] = input[y][:index] + str(char) + input[y][index + 1:]
+    input[y] = input[y][:index] + char + input[y][index + 1:]
 
 def place_corners():
     for y in range (h):
@@ -35,9 +35,9 @@ def place_corners():
                      bottom in "#F7-":
                     replace(y, x, "L")
                 # corners as connectors
-                elif left in "F-" and \
+                elif left in "FL-" and \
                      bottom in "|JL":
-                    replace(y, x, 7)
+                    replace(y, x, "7")
                 elif right in "-J7" and \
                      top in "|F7":
                     replace(y, x, "L")
@@ -47,23 +47,6 @@ def place_corners():
                 elif left in "-FL" and \
                      top in "|F7":
                     replace(y, x, "J")
-                # TODO
-                # plus adding random - and | pipes 
-                # according to logic I don't understand
-                # i.e. top F and right | resulting in |
-                # where bottom is just . so | doesn't
-                # connect to anything.
-                # TODO 
-                # add random corners to end of pipes
-                # i.e. bottom oob and top | resulting in 
-                # J or L?
-                # NOTE
-                # The problem with these 2 additional rules 
-                # is they don't make any kind of logical sense
-                # and aren't explained on the task page.
-                # the logic would just have to be deduced
-                # but I doubt I can do that since somebody else
-                # came up with these seemingly arbitrary rules.
                 
     place_inputs()
 
@@ -76,15 +59,55 @@ def place_pipes():
                 left = c.get(f'{y},{x - 1}', '#')
                 bottom = c.get(f'{y + 1},{x}', '#')
                 right = c.get(f'{y},{x + 1}', '#')
-                if left in "-LF" and right in "-J7":
+        
+                # -
+                # connected statuses
+                # nokia, connecting traces; nokia = connected
+                nokia_left = left in "-FL"
+                nokia_right = right in "-J7"
+                top_obstructed = top in "#LJ-"
+                bottom_obstructed = bottom in "#7F-"
+                left_obstructed = left in "#|J7"
+                right_obstructed = right in "#|FL"
+                if top_obstructed and bottom_obstructed and \
+                  (nokia_left or nokia_right):
                     replace(y, x, "-")
-                if top in "|F7" and bottom in "|LJ":
+                    continue
+                if nokia_left and nokia_right:
+                    replace(y, x, "-")
+                    continue
+                if top_obstructed and bottom_obstructed and \
+                   not right_obstructed and not left_obstructed:
+                    replace(y, x, "-")
+                    continue
+                
+                # |
+                left_obstructed = left in "#|J7"
+                right_obstructed = right in "#|FL"
+                top_obstructed = top in "#-JL"
+                bottom_obstructed = bottom in "#-F7"
+                nokia_top = top in "|F7"
+                nokia_bottom = bottom in "|JL"
+                if left_obstructed and right_obstructed and \
+                  (nokia_bottom or nokia_top):
                     replace(y, x, "|")
+                    continue
+                if nokia_top and nokia_bottom:
+                    replace(y, x, "|")
+                    continue
+                if left_obstructed and right_obstructed and \
+                   not bottom_obstructed and not top_obstructed:
+                    replace(y, x, "|")
+                    continue
+                    
     place_inputs()
+
+
 
 def print_board():
     for y in range (h):
         print(input[y])
+
 
 def print_cost():
     cost = 0
@@ -99,7 +122,6 @@ def print_cost():
         ".": 0
     }
     for y in range (h):
-        break # !!!!
         for x in range (w):
             cost += multipliers[input[y][x]] * (1 + y + (x * 1000))
     print(f'cost {cost}')
@@ -108,7 +130,7 @@ def print_cost():
 if __name__ == "__main__":
     place_inputs()
     
-    for x in range(20):
+    for x in range(200):
         if x % 2 == 0:
             place_corners()
         else:
@@ -116,3 +138,4 @@ if __name__ == "__main__":
 
     print_board()
     print_cost()
+    
