@@ -1,5 +1,4 @@
-# Advent of Code
-## all years in one repo
+# Advent of Code - all years in one repo
 
 Summary for the years
 - 2015: Perl (10*)
