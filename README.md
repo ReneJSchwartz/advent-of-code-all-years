@@ -11,4 +11,4 @@ Summary for the years
 - 2025: GDScript (2*)
 - 2026: Lua (3*), Python (7*), nothing (1*)
 
-Total stars: 89*
+Total stars: 90*
