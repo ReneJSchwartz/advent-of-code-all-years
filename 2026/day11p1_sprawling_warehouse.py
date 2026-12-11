@@ -1,8 +1,4 @@
-# plus added first line e.g. acc = 2026
-input = open("11input").read().splitlines()
-
-for cmd in input:
-    if "if" in cmd:
-        cmd += " else acc"
+for cmd in open("11input").read().splitlines():
+    if "if" in cmd: cmd += " else acc";
     exec(cmd)
 print(acc)
