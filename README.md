@@ -9,6 +9,6 @@ Summary for the years
 - 2023: C# (9*)
 - 2024: JavaScript (6*) + Python (5*)
 - 2025: GDScript (2*)
-- 2026: Lua (3*), Python (6*), nothing (1*)
+- 2026: Lua (3*), Python (7*), nothing (1*)
 
-Total stars: 85*
+Total stars: 86*
