@@ -1,7 +1,7 @@
 # Advent of Code - all years in one repo
 
 Summary for the years
-- 2015: Perl ⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐, 🐍 Python ⭐⭐⭐⭐⭐, nothing ⭐⭐, C++ ⭐
+- 2015: Perl ⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐, 🐍 Python ⭐⭐⭐⭐⭐⭐⭐, nothing ⭐, C++ ⭐
 - 2016: Kotlin ⭐⭐⭐⭐
 - 2017: 🐍 Python ⭐⭐
 - 2018:
@@ -14,10 +14,10 @@ Summary for the years
 - 2025: GDScript ⭐⭐
 - 2026: 🐍 Python ⭐⭐⭐⭐⭐⭐⭐, Lua ⭐⭐⭐, nothing ⭐
 
-Total:  **93** ⭐
+Total:  **94** ⭐
 
 Top 5 languages:  
-🐍 Python: 34 ⭐  
+🐍 Python: 36 ⭐  
 C#: 29 ⭐  
 Perl: 10 ⭐  
 Javascript: 7 ⭐  
