@@ -5,7 +5,6 @@ using System.Text.RegularExpressions;
 public class Problem02
 {
     string _testDataP1 = @"E:\Git\aoc\advent-of-code-all-years\2023\VS\Day02\ExampleData.txt";
-    string _testDataP2 = @"C:\Git\AdventOfCode2023\Day02\Part2ExampleData.txt";
     string _realData = @"E:\Git\aoc\advent-of-code-all-years\2023\VS\Day02\Data.txt";
 
     /// <summary>
@@ -66,8 +65,49 @@ public class Problem02
         }
     }
 
+    /// <summary>
+    /// Count how many balls a sack needs to hold to pass a game and 
+    /// multiply and add those numbers together. Fast after the part one.
+    /// </summary>
     public void Part2()
     {
-        
+        var gamePowers = new List<int>();
+
+        foreach (var line in IO.Lines(_realData))
+        {
+            var games = line.Split(":")[1].Split(";");
+            var possible = true;
+
+            var justEnoughSack = new Dictionary<string, int>
+            {
+                ["red"] = 0,
+                ["green"] = 0,
+                ["blue"] = 0,
+            };
+
+            foreach (var minigame in games)
+            {
+                var minigameSack = new Dictionary<string, int>
+                {
+                    ["red"] = 0,
+                    ["green"] = 0,
+                    ["blue"] = 0,
+                };
+                var instructions = minigame.Split(",");
+                foreach (var instruction in instructions)
+                {
+                    (int number, string color) = instruction.Trim();
+                    minigameSack[color] += number;
+                }
+                justEnoughSack["red"] = Math.Max(justEnoughSack["red"], minigameSack["red"]);
+                justEnoughSack["green"] = Math.Max(justEnoughSack["green"], minigameSack["green"]);
+                justEnoughSack["blue"] = Math.Max(justEnoughSack["blue"], minigameSack["blue"]);
+            }
+            var powers = justEnoughSack.Values.Aggregate((a, b) => a * b);
+            gamePowers.Add(powers);
+        }
+
+        var aggregate = gamePowers.Aggregate((a, b) => a + b);
+        IO.Print("addition aggregate of gamepowers ids: " + aggregate);
     }
 }
