@@ -16,7 +16,9 @@ Summary for the years
 
 Total:  **93** ⭐
 
-Top 5:
-🐍 Python: 34 ⭐
-C#: 29 ⭐
-Perl: 10 ⭐
+Top 5 languages:  
+🐍 Python: 34 ⭐  
+C#: 29 ⭐  
+Perl: 10 ⭐  
+Javascript: 7 ⭐  
+Kotlin: 4 ⭐  
