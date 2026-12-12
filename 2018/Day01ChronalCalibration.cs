@@ -15,5 +15,28 @@ namespace _2018
             var nums = Parser.GetNumbersInt(File.ReadAllText(_realData));
             IO.Print(nums.Aggregate((a, b) => a + b));
         }
+
+        /// <summary>
+        /// See which goal is travelled twice when looping the inputs.
+        /// </summary>
+        public void Part2()
+        {
+            var nums = Parser.GetNumbersInt(File.ReadAllText(_realData));
+
+            var results = new List<int>();
+            var goal = 0;
+            for (int i = 0; i < 100000000; i++)
+            {
+                goal += nums[i % nums.Count];
+
+                if (results.Contains(goal))
+                {
+                    IO.Print(goal);
+                    break;
+                }
+
+                results.Add(goal);
+            }
+        }
     }
 }
