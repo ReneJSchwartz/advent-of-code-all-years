@@ -5,7 +5,7 @@ Summary for the years
 - 2016: Kotlin ⭐⭐⭐⭐
 - 2017: 🐍 Python ⭐⭐
 - 2018: C# ⭐⭐
-- 2019:
+- 2019: Rockstar ⭐ (1ooth star)
 - 2020: C# ⭐
 - 2021: C# ⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐, JavaScript ⭐
 - 2022: 🐍 Python ⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐, C# (Unity) ⭐
@@ -14,7 +14,7 @@ Summary for the years
 - 2025: GDScript ⭐⭐
 - 2026: 🐍 Python ⭐⭐⭐⭐⭐⭐⭐, Lua ⭐⭐⭐, nothing ⭐
 
-Total:  **99** ⭐
+Total:  *100!** ⭐
 
 Top 5 languages:  
 🐍 Python: 36 ⭐  
