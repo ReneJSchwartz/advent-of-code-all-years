@@ -14,7 +14,7 @@ Summary for the years
 - 2025: GDScript ⭐⭐
 - 2026: 🐍 Python ⭐⭐⭐⭐⭐⭐⭐, Lua ⭐⭐⭐, nothing ⭐
 
-Total:  *100!** ⭐
+Total:  **100!** ⭐
 
 Top 5 languages:  
 🐍 Python: 36 ⭐  
