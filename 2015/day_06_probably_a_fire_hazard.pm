@@ -49,17 +49,6 @@ for (split(/\n/, $lighting_instructions))
 
             }
         }
-        # for (my $i = $row_start; $i < $row_end + 1; $i++) {
-        #     my $index = 0;
-        #     my $recreation_cur_index = 0;
-        #     my $insertion_remaining = 0;
-        #     
-        #     # while (index < 1000)
-        #     # {
-                
-        #     # }
-        #     say @instructions;
-        # }
     }
     my @off = $_ =~ /off/g;
     if (scalar(@off))
